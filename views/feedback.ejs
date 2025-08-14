@@ -1,0 +1,14 @@
+<%layout("/layouts/boilerplate")%>
+<body>
+  <h3>Feedback Form</h3>
+
+  <form method="POST" action="/feedback">
+    <p>Logged in as: <%= user.email %></p>
+
+    <label for="feedback">Share Your Feedback:</label><br>
+    <textarea id="feedback" name="feedback" rows="4" cols="50" required></textarea><br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>

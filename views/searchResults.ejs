@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Search Results</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<div style="text-align:center;">
+<body class="search-results-page">
+  
+
+<h2 class="search-heading">Results for "<%= query %>"</h2>
+  <% if (products.length === 0) { %>
+    <p>No matching products found.</p>
+  <% } else { %>
+    <div class="product-grid">
+      <% products.forEach(p => { %>
+        <div class="product-card">
+          <a href="/product/<%= p.id %>">
+            <img src="/images/<%= p.image_url %>" alt="<%= p.name %>">
+            <h3><%= p.name %></h3>
+          </a>
+          <p>$<%= p.price %></p>
+          <button>Add to Cart</button>
+        </div>
+      <% }) %>
+    </div>
+  <% } %>
+  <br>
+  <a href="/">
+  <button class="back-home-btn">
+    ← Back to Home
+  </button>
+  </a>
+  </div>
+  
+</body>

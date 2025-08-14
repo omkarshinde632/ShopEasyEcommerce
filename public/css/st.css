@@ -1,0 +1,79 @@
+/* Product Detail Container */
+.product-detail {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Product Image */
+.product-detail img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Product Title */
+.product-detail h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+/* Product Info */
+.product-detail p {
+  font-size: 18px;
+  margin: 8px 0;
+  color: #555;
+}
+
+/* Price Styling */
+.product-detail p:nth-of-type(2) {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff6600;
+}
+
+/* Add to Cart Button */
+.product-detail button {
+  padding: 12px 30px;
+  background: linear-gradient(90deg, #28a745, #218838);
+  border: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 15px;
+}
+
+.product-detail button:hover {
+  background: linear-gradient(90deg, #218838, #1e7e34);
+  transform: translateY(-2px);
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Back to Home Link */
+.product-detail a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: linear-gradient(90deg, #007bff, #0056b3);
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.product-detail a:hover {
+  background: linear-gradient(90deg, #0056b3, #004095);
+  transform: translateY(-2px);
+}

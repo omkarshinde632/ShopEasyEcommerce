@@ -1,0 +1,19 @@
+
+<%layout("/layouts/boilerplate")%>
+<body>
+  <head>
+  <title><%= product.name %></title>
+  <link rel="stylesheet" href="/css/st.css">
+  </head>
+  <div class="product-detail">
+    <img src="/images/<%= product.image_url %>" alt="<%= product.name %>">
+    <h1><%= product.name %></h1>
+    <p>Category: <%= product.category %></p>
+    <p>Price: $<%= product.price %></p>
+    <p><%= product.description || "No description available." %></p>
+    <button>Add to Cart</button>
+    <br><br>
+    <a href="/">← Back to Home</a>
+  </div>
+</body>
+</html>
